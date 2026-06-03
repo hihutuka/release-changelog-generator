@@ -1,0 +1,29 @@
+{
+  "name": "release-changelog-generator",
+  "version": "1.0.0",
+  "description": "Semantic Versioningに基づくリリースノート・チェンジログの自動生成GitHub Action",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test src/__tests__/",
+    "lint": "echo 'No linter configured yet'"
+  },
+  "keywords": [
+    "github-action",
+    "release",
+    "changelog",
+    "semantic-versioning",
+    "conventional-commits",
+    "open-source"
+  ],
+  "author": "hihutuka",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/github": "^6.0.0",
+    "js-yaml": "^4.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hihutuka/release-changelog-generator"
+  }
+}

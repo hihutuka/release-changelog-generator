@@ -1,0 +1,44 @@
+name: 'Release Changelog Generator'
+description: 'Semantic Versioningに基づくリリースノート・チェンジログの自動生成GitHub Action'
+author: 'hihutuka'
+
+branding:
+  icon: 'file-text'
+  color: 'purple'
+
+inputs:
+  github-token:
+    description: 'GitHub Token for API access'
+    required: true
+  config-path:
+    description: 'Path to the changelog configuration file'
+    required: false
+    default: '.github/changelog.yml'
+  update-changelog:
+    description: 'Update CHANGELOG.md file'
+    required: false
+    default: 'true'
+  create-release:
+    description: 'Create GitHub Release'
+    required: false
+    default: 'true'
+  draft:
+    description: 'Create as draft release'
+    required: false
+    default: 'false'
+  prerelease:
+    description: 'Mark as prerelease'
+    required: false
+    default: 'false'
+
+outputs:
+  changelog:
+    description: 'Generated changelog content'
+  version:
+    description: 'Detected version from tag'
+  release-url:
+    description: 'URL of created GitHub Release'
+
+runs:
+  using: 'node20'
+  main: 'src/index.js'
